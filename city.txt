@@ -1,0 +1,43 @@
+LOCATIONS
+1 City Hall
+2 Hospital
+3 Fire Station
+4 Airport
+5 University
+6 Mall
+7 Park
+8 Railway Station
+9 Tech Park
+10 Power Plant
+11 Police HQ
+12 Library
+13 Stadium
+14 Market
+15 Bus Terminal
+
+ROADS
+City Hall Hospital 4
+City Hall Mall 6
+City Hall University 6
+Hospital Fire Station 5
+Hospital Mall 7
+Hospital Park 5
+Fire Station Airport 8
+Fire Station Park 8
+Fire Station Tech Park 6
+Airport Tech Park 6
+Airport Power Plant 6
+University Mall 12
+University Railway Station 9
+University Library 6
+Mall Park 9
+Mall Railway Station 3
+Mall Library 15
+Park Tech Park 9
+Park Police HQ 8
+Park Railway Station 10
+Railway Station Tech Park 11
+Railway Station Police HQ 14
+Railway Station Market 14
+Railway Station Library 11
+Railway Station Stadium 5
